@@ -1,1 +1,2 @@
-=== README.adoc
+=== Sentrifugo async resource definition
+
