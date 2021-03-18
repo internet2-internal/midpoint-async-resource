@@ -3,3 +3,11 @@
 ==== Annotated resource definition file for a simple message-based async resource--Top-level elements only
 
 image::images/sentrifugoResourceDefXS.png[Top level elements]
+
+*Line 1*
+<?xml version="1.0" encoding="UTF-8"?>
+
+As with all XML files, the first line identifies the file as XML, including the version of XML being used. It is also useful to include a statement of the encoding used in the file:
+
+
+
