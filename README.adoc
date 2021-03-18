@@ -1,2 +1,5 @@
 === Sentrifugo async resource definition
 
+==== Annotated resource definition file for a simple message-based async resource
+
+image::images/sentrifugoResourceDefXS.png[Top level elements]
