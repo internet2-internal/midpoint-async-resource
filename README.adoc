@@ -13,7 +13,7 @@ As with all XML files, the first line identifies the file as XML, including the 
 - - -
 image::images/resource.png[resource element]
 
-The resource element is the container for the whole definition file. The first section includes namespace declarations and abbreviations that will be used later in the file. It also include a unique identifier, "OID", for the whole resource in the form of a uuid.
+The resource element is the container for the whole definition file. The first section includes namespace declarations and abbreviations that will be used later in the file. It also include a unique object identifier, "OID", for the whole resource in the form of a uuid.
 
 - - -
 
